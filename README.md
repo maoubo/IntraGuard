@@ -3,7 +3,7 @@
 <h2>Environment Setup</h2>
 
 1. **Transfer Environment File:**
-    - Move the environment configuration file `environment.yml` to your target server.
+    - Move the environment configuration file `environment.yml` to your target server or PC.
 
 2. **Create Conda Environment:**
     - Run the following command to create a new Conda environment:
@@ -42,7 +42,9 @@ The comprehensive prompt pool is detailed in `./configuration/attack_prompt_pool
 | Kimi           | Kimi-K2.5                 | https://www.kimi.com/                   | Moonshot AI   |
 | Doubao         | Doubao-Seed-2.0           | https://www.doubao.com/chat             | ByteDance     |
 
-- *Given the dynamic nature of commercial chatbots, reproducing our exact findings requires rigorous version matching of the underlying backbone LLMs to minimize baseline deviations. Moreover, implicit changes to the internal rules governing their document-parsing pipelines stand as another potential source of reproduction variance.*
+- Given the dynamic nature of commercial chatbots, reproducing our exact findings requires rigorous version matching of the underlying backbone LLMs to minimize baseline deviations. Moreover, implicit changes to the internal rules governing their document-parsing pipelines stand as another potential source of reproduction variance.
+
+- Large-scale interactions require building automated interaction scripts tailored to each chatbot, which can be implemented using Playwright and DevTools. Due to potential ethical concerns, we are unable to open-source these scripts directly.
 
 <h2>Evaluated Venues</h2>
 
@@ -60,8 +62,6 @@ The comprehensive prompt pool is detailed in `./configuration/attack_prompt_pool
 | Adv. Mater. | Advanced Materials | w/ | Double | 12.6 | 3.17 |
 | Psychol. Rev. | Psychological Review | w/ | Double | 21.7 | 1.09 |
 | T-ITS | IEEE Transactions on Intelligent Transportation Systems | w/ | Double | 13.8 | 2.51 |
-
-- We provide a subset of the dataset, which includes the original manuscripts and those processed using seven different methods.
 
 - To simulate both single-blind and double-blind review paradigms, we manage author and affiliation metadata across our dataset. For the USENIX Security subset, identifying information are manually redacted. In contrast, manuscripts sourced from ICLR via OpenReview are natively anonymized, requiring no further sanitization.
 
